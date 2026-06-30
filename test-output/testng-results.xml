@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-29T16:09:03 IST" name="Default suite" finished-at="2026-06-29T16:09:28 IST" duration-ms="25661">
+    <groups>
+    </groups>
+    <test started-at="2026-06-29T16:09:03 IST" name="Default test" finished-at="2026-06-29T16:09:28 IST" duration-ms="25661">
+      <class name="RankMF_Test.Login_Test_1">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RankMF_Test.Login_Test_1@7f485fda]" started-at="2026-06-29T16:09:03 IST" name="setUp" finished-at="2026-06-29T16:09:15 IST" duration-ms="12015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginWithMpin()[pri:0, instance:RankMF_Test.Login_Test_1@7f485fda]" started-at="2026-06-29T16:09:15 IST" name="loginWithMpin" finished-at="2026-06-29T16:09:15 IST" duration-ms="700" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithMpin -->
+        <test-method signature="verifyExploreNavigation()[pri:0, instance:RankMF_Test.Login_Test_1@7f485fda]" started-at="2026-06-29T16:09:15 IST" name="verifyExploreNavigation" finished-at="2026-06-29T16:09:23 IST" depends-on-methods="RankMF_Test.Login_Test_1.loginWithMpin" duration-ms="7145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyExploreNavigation -->
+        <test-method signature="verifynavdate()[pri:0, instance:RankMF_Test.Login_Test_1@7f485fda]" started-at="2026-06-29T16:09:23 IST" name="verifynavdate" finished-at="2026-06-29T16:09:23 IST" depends-on-methods="RankMF_Test.Login_Test_1.verifyExploreNavigation" duration-ms="505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifynavdate -->
+        <test-method signature="verifySchemeCount()[pri:0, instance:RankMF_Test.Login_Test_1@7f485fda]" started-at="2026-06-29T16:09:23 IST" name="verifySchemeCount" finished-at="2026-06-29T16:09:28 IST" depends-on-methods="RankMF_Test.Login_Test_1.verifynavdate" duration-ms="5192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySchemeCount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RankMF_Test.Login_Test_1@7f485fda]" started-at="2026-06-29T16:09:28 IST" name="tearDown" finished-at="2026-06-29T16:09:28 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- RankMF_Test.Login_Test_1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
